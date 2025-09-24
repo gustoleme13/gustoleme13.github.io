@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Página de Vendas - E-books de Hábitos Saudáveis & Motivação</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%;font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;text-rendering:optimizeLegibility;background:linear-gradient(180deg,#0f1724 0%, #071023 100%);color:#f7fafc}
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:1100px;margin:28px auto;padding:24px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.08));border-radius:16px;box-shadow:0 10px 30px rgba(2,6,23,0.6)}
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 6px}
+    .logo{display:flex;align-items:center;gap:12px}
+    .logo .mark{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,#34d399,#f97316);display:flex;align-items:center;justify-content:center;font-weight:700;color:#072;box-shadow:0 6px 18px rgba(20,20,20,0.4)}
+    .logo h1{font-size:18px;color:#fff}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:28px}
+    .hero .headline{animation:fadeInUp .7s ease both}
+    .eyebrow{display:inline-block;background:rgba(255,255,255,0.06);padding:6px 10px;border-radius:999px;font-weight:700;color:#fff;margin-bottom:12px}
+    h2{font-size:36px;line-height:1.02;color:#fff;margin-bottom:12px}
+    p.lead{color:rgba(255,255,255,0.9);font-size:17px;margin-bottom:18px}
+    .ctas{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-block;padding:14px 22px;border-radius:12px;font-weight:800;letter-spacing:0.3px;cursor:pointer;transition:transform .12s ease, box-shadow .12s ease}
+    .btn-primary{background:linear-gradient(90deg,#10b981,#f97316);color:#061219;box-shadow:0 10px 30px rgba(16,185,129,0.12)}
+    .btn-ghost{background:transparent;border:2px solid rgba(255,255,255,0.08);color:#fff}
+    .btn:hover{transform:translateY(-4px)}
+    .hero-image{display:flex;align-items:center;justify-content:center}
+    .card{background:linear-gradient(180deg,#021124,rgba(2,6,23,0.4));padding:18px;border-radius:14px;border:1px solid rgba(255,255,255,0.03)}
+    .card img{width:100%;height:auto;border-radius:10px;display:block}
+    .benefits{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;padding:18px 6px;margin-top:12px}
+    .benefit{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.05));padding:14px;border-radius:12px;display:flex;gap:12px;align-items:flex-start}
+    .icon{font-size:22px}
+    .benefit h4{font-size:16px;color:#fff}
+    .benefit p{color:rgba(255,255,255,0.78);font-size:14px}
+    .testimonials{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:18px 6px;margin-top:18px}
+    .test-card{background:linear-gradient(180deg,#041427,rgba(2,6,23,0.3));padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .stars{color:#fbbf24;margin-bottom:8px}
+    .quote{color:rgba(255,255,255,0.9);font-size:14px;margin-bottom:12px}
+    .author{font-weight:700;color:#fff;font-size:13px}
+    .authority{display:flex;gap:18px;align-items:center;padding:18px;margin-top:18px}
+    .seal{width:96px;height:96px;border-radius:999px;background:linear-gradient(135deg,#f97316,#f59e0b);display:flex;align-items:center;justify-content:center;font-weight:800;color:#071;box-shadow:0 8px 30px rgba(0,0,0,0.45)}
+    .guarantee{flex:1}
+    .guarantee h3{color:#fff;margin-bottom:8px}
+    .guarantee p{color:rgba(255,255,255,0.9)}
+    .offer{margin-top:16px;padding:18px;border-radius:12px;background:linear-gradient(90deg, rgba(255,255,255,0.02), rgba(0,0,0,0.05));display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .price{font-size:28px;font-weight:900;color:#fff}
+    .countdown{background:rgba(249,115,22,0.12);padding:8px 12px;border-radius:8px;color:#fff;font-weight:800}
+    .final-cta{margin-top:22px;padding:26px;border-radius:14px;text-align:center;background:linear-gradient(180deg,#071022, #02101a);border:1px solid rgba(255,255,255,0.03)}
+    .final-cta h3{font-size:22px;margin-bottom:10px}
+    .final-cta p{color:rgba(255,255,255,0.9);margin-bottom:16px}
+    footer{margin-top:18px;padding:18px;text-align:center;color:rgba(255,255,255,0.6);font-size:13px}
+    @keyframes fadeInUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+    .fade-in{animation:fadeInUp .6s ease both}
+    @media (max-width:960px){.hero{grid-template-columns:1fr;}.testimonials{grid-template-columns:1fr}.benefits{grid-template-columns:1fr}.hero-image{order:-1;margin-bottom:12px}}
+  </style>
+</head>
+<body>
+  <div class="wrap" role="main">
+    <header>
+      <div class="logo">
+        <div class="mark">EH</div>
+        <div>
+          <h1 style="font-size:18px;margin-bottom:2px">E-books de Hábitos Saudáveis</h1>
+          <div style="font-size:12px;color:rgba(255,255,255,0.6)">Motivação • Dieta • Receitas</div>
+        </div>
+      </div>
+      <nav aria-label="Ações">
+        <a class="btn btn-primary" href="https://pay.kiwify.com.br/produto-fitness" style="padding:10px 16px;font-size:14px">Comprar Agora</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <div class="headline">
+          <div class="eyebrow">Oferta por tempo limitado</div>
+          <h2>E-books de Hábitos Saudáveis e Guias de Receitas</h2>
+          <p class="lead">Transforme sua rotina com hábitos saudáveis, motivação diária e receitas práticas. Tudo isso por menos de R$120!</p>
+
+          <div class="ctas">
+            <a class="btn btn-primary" href="https://pay.kiwify.com.br/produto-fitness" aria-label="Comprar agora">Quero Começar Agora</a>
+            <a class="btn btn-ghost" href="#benefits" style="padding:12px 18px">Ver Benefícios</a>
+          </div>
+
+          <div style="margin-top:14px;color:#fde68a;font-weight:800">Últimas vagas — Garanta seu desconto</div>
+        </div>
+
+        <div class="benefits" id="benefits">
+          <div class="benefit fade-in">
+            <div class="icon">✅</div>
+            <div>
+              <h4>Guias de Dieta e Receitas</h4>
+              <p>Receitas fáceis de seguir para manter sua dieta de forma prática e saborosa.</p>
+            </div>
+          </div>
+
+          <div class="benefit fade-in">
+            <div class="icon">⚡</div>
+            <div>
+              <h4>Motivação Diária</h4>
+              <p>Dicas e hábitos que transformam sua rotina e aumentam sua disciplina.</p>
+            </div>
+          </div>
+
+          <div class="benefit fade-in">
+            <div class="icon">🍎</div>
+            <div>
+              <h4>Aprenda Hábitos Saudáveis</h4>
+              <p>Inclua práticas simples que trazem grandes resultados a longo prazo.</p>
+            </div>
+          </div>
+
+          <div class="benefit fade-in">
+            <div class="icon">🔒</div>
+            <div>
+              <h4>Suporte e Garantia</h4>
+              <p>Garantia de satisfação e pagamentos seguros.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero-image">
+        <div class="card" aria-hidden="false">
+          <img src="https://via.placeholder.com/420x360.png?text=E-books+Hábitos+Saudáveis" alt="Ilustração dos e-books de hábitos saudáveis">
+          <div style="margin-top:12px;display:flex;gap:8px;align-items:center;justify-content:space-between">
+            <div style="font-weight:800;color:#fff">E-books de Hábitos</div>
+            <div style="font-size:13px;color:rgba(255,255,255,0.8)">Preço especial</div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="testimonials" aria-label="Depoimentos de clientes">
+      <div class="test-card">
+        <div class="stars">★★★★★</div>
+        <div class="quote">"Aprendi a manter hábitos saudáveis e minhas receitas favoritas sem culpa."</div>
+        <div class="author">— Mariana, 29 anos</div>
+      </div>
+
+      <div class="test-card">
+        <div class="stars">★★★★★</div>
+        <div class="quote">"Melhorei minha alimentação e minha motivação diária mudou completamente."</div>
+        <div class="author">— João, 35 anos</div>
+      </div>
+
+      <div class="test-card">
+        <div class="stars">★★★★★</div>
+        <div class="quote">"Receitas fáceis e hábitos que realmente funcionam. Recomendo!"</div>
+        <div class="author">— Ana, 41 anos</div>
+      </div>
+    </section>
+
+    <section class="authority">
+      <div class="seal" aria-hidden="true">OK</div>
+      <div class="guarantee">
+        <h3>Garantia de Satisfação — 30 Dias</h3>
+        <p>Se você não notar melhorias em 30 dias, devolvemos 100% do seu investimento. Produto com selo de segurança e pagamentos protegidos.</p>
+      </div>
+    </section>
+
+    <div class="offer">
+      <div>
+        <div style="font-size:13px;color:rgba(255,255,255,0.8);font-weight:700">Oferta Especial</div>
+        <div class="price">Menos de R$120 <span style="font-size:13px;color:rgba(255,255,255,0.6);font-weight:600">(à vista)</span></div>
+        <div style="font-size:13px;color:rgba(255,255,255,0.7)">Bônus: Acesso a conteúdos extras exclusivos</div>
+      </div>
+      <div style="display:flex;flex-direction:column;align-items:flex-end;gap:8px">
+        <div class="countdown">Últimas 12 vagas</div>
+        <a class="btn btn-primary" href="https://pay.kiwify.com.br/produto-fitness" style="padding:12px 18px">GARANTIR AGORA</a>
+      </div>
+    </div>
+
+    <section class="final-cta">
+      <h3>Última chamada — comece seus hábitos saudáveis agora</h3>
+      <p>Oferta por tempo limitado — Não perca as últimas vagas com desconto. Comece hoje e veja mudanças reais na sua rotina.</p>
+      <a class="btn btn-primary" href="https://pay.kiwify.com.br/produto-fitness" style="font-size:18px;padding:14px 26px">QUERO MEUS E-BOOKS</a>
+    </section>
+
+    <footer>
+      <div>© 2025 E-books de Hábitos Saudáveis. Todos os direitos reservados.</div>
+      <div style="margin-top:6px;color:rgba(255,255,255,0.45);font-size:12px">Aviso: Resultados variam conforme esforço individual. Consulte um profissional de saúde antes de iniciar qualquer programa.</div>
+    </footer>
+  </div>
+</body>
+</html>
